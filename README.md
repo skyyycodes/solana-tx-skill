@@ -188,12 +188,20 @@ This keeps responses fast and focused, and it's exactly the pattern the Solana A
 
 The skill installs into your agent's skills directory (`~/.claude/skills/solana-tx` by default), with `agents/`, `commands/`, and `rules/` copied alongside, and `CLAUDE.md` placed where your agent reads project/global configuration.
 
+### Quick install (one line)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/skyyycodes/solana-tx-skill/main/setup.sh | bash
+```
+
+This downloads [`setup.sh`](setup.sh), which clones the repo to a temp directory and runs `install.sh` with defaults. Inspect it first if you prefer — it's a short, readable shell script.
+
 ### Option A — Custom install (recommended for manual setup)
 
 Gives you full control over location and which components to copy.
 
 ```bash
-git clone https://github.com/<your-org>/solana-tx-skill
+git clone https://github.com/skyyycodes/solana-tx-skill
 cd solana-tx-skill
 ./install-custom.sh
 ```
@@ -248,7 +256,7 @@ cp CLAUDE.md ~/.claude/CLAUDE.md        # optional
 ### Submodule into the kit
 
 ```bash
-git submodule add https://github.com/<your-org>/solana-tx-skill skills/solana-tx-skill
+git submodule add https://github.com/skyyycodes/solana-tx-skill skills/solana-tx-skill
 ```
 
 ### Uninstall
